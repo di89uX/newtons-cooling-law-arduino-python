@@ -26,8 +26,7 @@ Where:
 
 ## Setup
 ### 1. Arduino
-Upload the code from `Arduino_Code/newtons_cooling.ino` to your Arduino.
-
+Upload the code from `Arduino Code/test3.ino` to your Arduino.
 ### 2. Python
 Install dependencies:
 ```bash
