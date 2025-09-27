@@ -141,7 +141,7 @@ def update(frame):
                 f"k = {k:.4f} 1/s\n"
                 f"t½ = {np.log(2)/k:.2f} s"
             )
-            print(f"Frame {frame}: Curve fitted, T_env={T_env:.2f}, T0={T0:.2f}, k={k:.4f}")
+            print(f"Frame {frame}: Curve fitted, T0={T0:.2f}, k={k:.2f}")
         except RuntimeError as e:
             print(f"Frame {frame}: Curve fit error: {e}")
 
